@@ -9,3 +9,8 @@ node_modules/
 # Archivos del sistema
 Thumbs.db
 .vscode/
+
+# Archivos de prueba
+pruebas-mari/
+importante.txt
+web/dist/
